@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+src/data.json
+.data-app-assets/
+.data-app-offline/
+.data-app-publish/
+.sites*/
+.openai/*credential*
+*.log
+__pycache__/

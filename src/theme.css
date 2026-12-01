@@ -1,0 +1,58 @@
+/* Palette observed on stellarus.com, 2026-10-29; adapted for an operational dashboard. */
+:root {
+  color-scheme: light dark;
+  --adaptive-theme: 1;
+  --font-sans-default: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  --font-sans: var(--font-sans-default);
+  --background: light-dark(#ffffff, #0b1220);
+  --surface: light-dark(#f7f9fd, #101b2e);
+  --surface-raised: light-dark(#ffffff, #17243a);
+  --muted: light-dark(#eef3fb, #162339);
+  --control: light-dark(#ffffff, #142137);
+  --control-hover: light-dark(#e8effb, #1d3150);
+  --interaction-hover: var(--muted);
+  --interaction-active: var(--control-hover);
+  --text: light-dark(#14213b, #f7f9fd);
+  --secondary: light-dark(#53637d, #adbbd1);
+  --border: light-dark(#dce4ef, #2a3a52);
+  --border-strong: light-dark(#c2cede, #465c7a);
+  --accent: light-dark(#2563eb, #8db7ff);
+  --positive: light-dark(#137b64, #61d4b1);
+  --negative: light-dark(#bb3348, #ff91a2);
+  --chart-1: light-dark(#2563eb, #8db7ff);
+  --chart-2: light-dark(#5367ad, #b0bdf5);
+  --chart-3: light-dark(#207f89, #72cbd3);
+  --chart-4: light-dark(#a9711b, #ebc276);
+  --chart-5: light-dark(#7963ad, #c5a8f4);
+  --chart-6: light-dark(#597292, #9db8dc);
+  --chart-7: light-dark(#bb3348, #ff91a2);
+  --chart-8: light-dark(#78899f, #adbbd1);
+  --chart-neutral-fill: color-mix(in srgb, var(--text) 4%, var(--surface));
+  --ranked-list-fill: color-mix(in srgb, var(--chart-1) 14%, var(--surface));
+  --ranked-list-fill-hover: color-mix(in srgb, var(--chart-1) 22%, var(--surface));
+  --movement-positive: var(--positive);
+  --movement-negative: var(--negative);
+  --movement-total: var(--secondary);
+  --card-radius: 14px;
+  --data-card-radius: 16px;
+  --data-card-background: var(--background);
+  --control-radius: 10px;
+  --mark-radius: 5;
+  --card-shadow: 0 3px 12px rgb(14 34 70 / 4%);
+  --shadow: 0 12px 30px -8px rgb(7 11 20 / 18%);
+  --health-info-bg: light-dark(#edf3ff, #132744);
+  --health-info: light-dark(#245bc5, #9ac0ff);
+  --health-review-bg: light-dark(#f1eef9, #29213e);
+  --health-review: light-dark(#6a4e98, #d0b4f4);
+  --health-alert-bg: light-dark(#fff3dc, #342915);
+  --health-alert: light-dark(#8b5c10, #edc77e);
+  --health-risk-bg: light-dark(#fff0f2, #381e2b);
+  --health-risk: var(--negative);
+  --health-done-bg: light-dark(#eaf7f1, #153329);
+  --data-app-chrome-background: light-dark(#f7f9fd, #070b14);
+  --data-app-chrome-text: var(--text);
+}
+:root:not([data-app-theme]),
+:root:is([data-app-theme="original"], [data-app-theme="codex-classic"]) {
+  --dashboard-background: light-dark(#f2f5fa, #070b14);
+}
